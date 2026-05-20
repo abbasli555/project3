@@ -1,0 +1,15 @@
+services:
+  db-customer:
+    image: mysql:8
+    container_name: db_customer
+    environment:
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: customer
+    ports:
+      - "3309:3306"
+
+  adminer_customer:
+    image: adminer
+    container_name: adminer_customer
+    ports:
+      - "8582:8080"
